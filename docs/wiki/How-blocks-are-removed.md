@@ -1,7 +1,5 @@
 # How blocks are removed
 
-Written against v1.3.1.
-
 This page says what the plugin changes in the editor and what it leaves alone, which is what decides most of the behavior described in [Troubleshooting](Troubleshooting.md).
 
 ## Blocks: an allow-list built on the server

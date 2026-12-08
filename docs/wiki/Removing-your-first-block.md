@@ -2,8 +2,6 @@
 
 <!-- cspell:ignore multisite -->
 
-Written against v1.3.1.
-
 At the end of this page, one block you choose is gone from the block inserter on your site, and you know where to put it back.
 
 This walkthrough uses a single site (the plugin activated on one site, not network-activated). On a network, the same steps run from the network admin; see [Running on a multisite network](Running-on-a-multisite-network.md).

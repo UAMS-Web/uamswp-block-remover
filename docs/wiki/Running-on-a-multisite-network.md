@@ -2,8 +2,6 @@
 
 <!-- cspell:ignore multisite subsite -->
 
-Written against v1.3.1.
-
 On a multisite network the plugin works in one of two modes, decided by how it is activated. Network activation gives one list for every site; activating it on individual sites gives each site its own list.
 
 ## Network activation: one list for the whole network

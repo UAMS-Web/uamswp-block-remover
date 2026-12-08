@@ -2,8 +2,6 @@
 
 <!-- cspell:ignore multisite -->
 
-Written against v1.3.1.
-
 - [The settings page says it could not load blocks from the REST API](#the-settings-page-says-it-could-not-load-blocks-from-the-rest-api)
 - [There is no Block Remover page under Settings](#there-is-no-block-remover-page-under-settings)
 - [A removed block still appears in the inserter](#a-removed-block-still-appears-in-the-inserter)
