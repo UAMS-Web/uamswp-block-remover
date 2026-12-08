@@ -14,13 +14,55 @@
         }
     ],
     "dictionaries": ["project-words"],
-    "overrides": [],
+    // This file names the words below to admit them elsewhere, so it ignores them itself:
+    // cspell:ignore analyse animoto crowdsignal dailymotion Gnomovision imdb issuu kickstarter loginout
+    // cspell:ignore mixcloud nextpage reverbnation scribd shivammathur slideshare smugmug soundcloud
+    // cspell:ignore videopress Yoyodyne
+    "overrides": [
+        // WordPress core block names (`core/loginout`, `core/nextpage`) and the embed provider slugs and
+        // labels (`animoto` and `Animoto`, and the rest): the default block list and its test spell them
+        // as WordPress registers them, so they are names that cannot be reworded.
+        {
+            "filename": ["uamswp-block-remover.php", "tests/Unit/DefaultsTest.php"],
+            "words": [
+                "animoto",
+                "crowdsignal",
+                "dailymotion",
+                "imdb",
+                "issuu",
+                "kickstarter",
+                "loginout",
+                "mixcloud",
+                "nextpage",
+                "reverbnation",
+                "scribd",
+                "slideshare",
+                "smugmug",
+                "soundcloud",
+                "videopress"
+            ]
+        },
+        // `analyse` is PHPStan's own subcommand, spelled the British way by the tool: the composer
+        // script and the PHPStan configuration invoke it by that name.
+        {
+            "filename": ["composer.json", "phpstan.neon.dist"],
+            "words": ["analyse"]
+        },
+        // `shivammathur` is the owner of the setup-php action the composite action pins.
+        {
+            "filename": [".github/actions/setup/action.yml"],
+            "words": ["shivammathur"]
+        }
+    ],
     // scripts/spell.mjs reads files with --dot so .github/ and .githooks/ are checked, which also makes
     // every other dot-path reachable. Each exclusion below is deliberate.
     // .claude/, .agents/ and .cursor/ hold the files the sync writes: their spelling is checked at
     // the source, in UAMS-Web/uams-claude-skills, and a word list copied here for them would only
     // grow. A repository with its own skills or rules there removes the entry that covers them.
+    // LICENSE is the GPL text reproduced verbatim (its sample names `Gnomovision` and `Yoyodyne`
+    // included), so it is excluded rather than corrected or allow-listed.
     "ignorePaths": [
+        "LICENSE",
         ".git/**",
         ".claude/**",
         ".agents/**",
