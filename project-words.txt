@@ -394,6 +394,7 @@ PCOV
 pcre
 pecl
 perfile
+pestphp
 personname
 peststan
 pgrep
@@ -547,6 +548,7 @@ subpages
 subpaths
 subshell
 subsite
+subsites
 subtest
 suggestable
 superproject
@@ -588,6 +590,7 @@ uamshealth
 uamshealthmu
 uamsnow
 uamspeople
+uamswp
 uamswppusher
 uasys
 ueberdosis
