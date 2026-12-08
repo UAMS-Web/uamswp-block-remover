@@ -2,8 +2,6 @@
 
 <!-- cspell:ignore multisite uamswp -->
 
-Written against v1.3.1.
-
 The plugin has one settings page and stores everything in one option. This page lists where the page is, what each control does and what is stored.
 
 ## Where the page is

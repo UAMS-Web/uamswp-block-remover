@@ -1,7 +1,5 @@
 # Hiding embed providers
 
-Written against v1.3.1.
-
 The Embed block (`core/embed`) offers one variation per provider: YouTube, Vimeo, TikTok and so on. Removing `core/embed` removes all of them. To keep the block and hide only some providers, use the *Embed Variations* section of the settings page.
 
 1. Open *Settings*, *Block Remover* (on a network: *Network Admin*, *Settings*, *Block Remover*).
