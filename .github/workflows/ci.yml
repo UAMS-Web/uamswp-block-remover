@@ -47,10 +47,9 @@ jobs:
   checks:
     uses: UAMS-Web/uams-ci-workflows/.github/workflows/ci.yml@v0.39.6
     with:
-      # Pest also runs on Windows and macOS (#113): both are development platforms here, and the suite
-      # starts PHP through the shell and builds paths that differ between them. Every other job keeps
-      # the chain's default, Linux only.
-      all-platform-jobs: pest
+      # The unit tests run on Linux, Windows and macOS; the chain decides which other jobs do
+      # (UAMS-Web/uams-claude-skills#1387).
+      linux-only: false
       mutate-paths: admin uamswp-block-remover.php
       mutate-ignore-paths: admin uamswp-block-remover.php tests
       pest-command: composer test:unit
