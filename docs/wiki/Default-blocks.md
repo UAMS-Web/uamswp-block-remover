@@ -10,7 +10,6 @@ These blocks are removed when the plugin is activated, until the list is first s
 | `core/audio` |
 | `core/avatar` |
 | `core/calendar` |
-| `core/classic` |
 | `core/categories` |
 | `core/column` |
 | `core/columns` |
@@ -26,6 +25,7 @@ These blocks are removed when the plugin is activated, until the list is first s
 | `core/comments-pagination-previous` |
 | `core/comments-title` |
 | `core/cover` |
+| `core/freeform` |
 | `core/gallery` |
 | `core/latest-comments` |
 | `core/latest-posts` |

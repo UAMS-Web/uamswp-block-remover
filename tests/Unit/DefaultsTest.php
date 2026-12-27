@@ -20,7 +20,6 @@ test('the default blocked blocks are the pinned list', function (): void {
         'core/audio',
         'core/avatar',
         'core/calendar',
-        'core/classic',
         'core/categories',
         'core/column',
         'core/columns',
@@ -36,6 +35,7 @@ test('the default blocked blocks are the pinned list', function (): void {
         'core/comments-pagination-previous',
         'core/comments-title',
         'core/cover',
+        'core/freeform',
         'core/gallery',
         'core/latest-comments',
         'core/latest-posts',
@@ -84,6 +84,13 @@ test('the post template entry is the real block name', function (): void {
 
     expect($blocks)->toContain('core/post-template')
         ->and($blocks)->not->toContain('core/core/post-template');
+});
+
+test('the Classic block entry is the real block name', function (): void {
+    $blocks = uamswp_block_remover_default_blocks();
+
+    expect($blocks)->toContain('core/freeform')
+        ->and($blocks)->not->toContain('core/classic');
 });
 
 test('every default blocked name survives the block name sanitizer', function (): void {
