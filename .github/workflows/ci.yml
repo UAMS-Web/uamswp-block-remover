@@ -11,6 +11,9 @@ name: CI
 # ruleset requires `CI` and never a job by name. Keep `needs:` naming every job in this file.
 # The repository is public, so the jobs run without a `RUN_REMOTE_CI` gate.
 #
+# `guard` is on: the repository is public, so the chain fails a run that tracks a file named like a secret
+# or a data export.
+#
 # Mutation testing runs on the PHP files a pull request or a push changes under `mutate-paths`, and
 # on everything `composer mutate` covers for a manual run.
 
@@ -53,6 +56,7 @@ jobs:
       pest-command: composer test:unit
       download-archive: true
       download-archive-command: node .claude/skills/download-archive-check/check-download-archive.mjs
+      guard: true
 
   # The one check a ruleset requires from this workflow. Keep `needs:` naming the call;
   # The `CI` job is the context a ruleset requires.
